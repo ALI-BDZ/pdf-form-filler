@@ -109,7 +109,3 @@ Visa Application Form.pdf Sample blank form
 
 - The sample form is blank.
 - An earlier Vite/React scaffold under `frontend/` contained only config files and no UI, so it was removed.
-
-## License
-
-MIT. See `LICENSE`.
